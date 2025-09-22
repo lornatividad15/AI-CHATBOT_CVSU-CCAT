@@ -1,0 +1,222 @@
+/* --------------------------------------
+   🔁 Global Reset
+-------------------------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1e1e1e;
+  color: #eaeaea;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* --------------------------------------
+   🧱 App Layout
+-------------------------------------- */
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* --------------------------------------
+   📌 Top Bar
+-------------------------------------- */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background-color: #1e1e1e;
+  border-bottom: 1px solid #333;
+}
+
+.left-menu {
+  position: relative;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  user-select: none;
+  color: #eaeaea;
+  font-weight: bold;
+  padding: 5px 8px;
+  border-radius: 10px;
+}
+
+.logo:hover {
+  background-color: #444;
+}
+
+.logo .arrow { 
+  font-size: 20px;
+  margin-bottom: 13px;
+}
+
+/* --------------------------------------
+   📂 Dropdown Menu
+-------------------------------------- */
+.dropdown {
+  position: absolute;
+  top: 32px;
+  background-color: #333;
+  border: 1px solid #444;
+  border-radius: 6px;
+  overflow: hidden;
+  z-index: 10;
+  min-width: 160px;
+}
+
+.dropdown-item {
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #444;
+}
+
+/* --------------------------------------
+   🔐 Login Button
+-------------------------------------- */
+.login-button {
+  background: #006B38;
+  border: 1px solid #888;
+  color: #eaeaea;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.login-button:hover {
+  background-color: #223b2f;
+}
+
+/* --------------------------------------
+   📜 Scrollable Content Area
+-------------------------------------- */
+.content-wrapper {
+  flex: 1;
+  height: calc(100vh - 60px);
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-color: #2c2c2c transparent;
+}
+
+/* --------------------------------------
+   💬 Main Content Layout
+-------------------------------------- */
+.main-content {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: visible;
+}
+
+/* --------------------------------------
+   💬 Chat Window
+-------------------------------------- */
+.chat-window {
+  flex: 1;
+  padding: 20px 0 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: visible;
+}
+
+/* --------------------------------------
+   💬 Message Bubbles
+-------------------------------------- */
+.message {
+  max-width: 70%;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.message.user {
+  align-self: flex-end;
+  background-color: #339B57;
+  color: white;
+}
+
+.message.bot {
+  align-self: flex-start;
+  background-color: #2a2a2a;
+  color: #eaeaea;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* --------------------------------------
+   💬 Input Area
+-------------------------------------- */
+.input-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #2c2c2c;
+  padding: 12px 16px;
+  border-radius: 20px;
+}
+
+.input-area textarea.chat-input {
+  flex: 1;
+  resize: none;
+  background-color: #2c2c2c;
+  color: white;
+  padding: 12px;
+  font-size: 14px;
+  outline: none;
+  border: none;
+  border-radius: 6px;
+  line-height: 1.5;
+  min-height: 55px;
+  max-height: 300px;
+  overflow-y: auto;
+  font-family: inherit;
+}
+
+.input-area button {
+  padding: 8px 14px;
+  height: 36px;
+  border: none;
+  background-color: #006B38;
+  color: white;
+  font-size: 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.input-area button:hover {
+  background-color: #223b2f;
+}
+
+/* --------------------------------------
+   ℹ️ Disclaimer
+-------------------------------------- */
+.disclaimer {
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+  margin: 10px 0 20px;
+  padding-bottom: 20px;
+}
