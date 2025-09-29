@@ -1,3 +1,77 @@
+/* Custom styles moved from LandingPage.js */
+.landing-page-scroll {
+  max-height: 100vh;
+  overflow-y: auto;
+  background: #fff;
+}
+
+.main-banner {
+  background: linear-gradient(120deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+
+.owl-carousel.owl-banner {
+  display: flex;
+  gap: 30px;
+}
+
+.banner-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  padding: 40px;
+  min-width: 350px;
+  flex: 1;
+}
+
+.services.section {
+  background: #f7fafd;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  margin-bottom: 30px;
+}
+.service-img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.team.section {
+  background: #f3f6fb;
+}
+.team-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  margin-bottom: 30px;
+}
+.team-img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.events.section {
+  background: #f7fafd;
+}
+.event-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  margin-bottom: 30px;
+  padding: 20px;
+}
+.event-img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
 /* 
 
 TemplateMo 586 Scholar

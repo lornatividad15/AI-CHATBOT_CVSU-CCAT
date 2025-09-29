@@ -1,10 +1,15 @@
 
+
 import React, { useEffect, useState } from "react";
 import "./vendor/bootstrap/css/bootstrap.min.css";
 import "./assets/css/fontawesome.css";
 import "./assets/css/templatemo-scholar.css";
 import "./assets/css/owl.css";
 import "./assets/css/animate.css";
+import "./assets/css/flex-slider.css";
+
+
+
 
 
 
@@ -12,16 +17,14 @@ function LandingPage() {
   const [preloaderVisible, setPreloaderVisible] = useState(true);
 
   useEffect(() => {
-    // Simulate window load event, or you can use a timeout for demo
-    // In real apps, you might want to wait for images/assets if needed
     const timer = setTimeout(() => {
       setPreloaderVisible(false);
-    }, 800); // 800ms for smooth fade, adjust as needed
+    }, 800);
     return () => clearTimeout(timer);
   }, []);
 
   return (
-    <>
+    <div className="landing-page-scroll">
       {/* Preloader */}
       {preloaderVisible && (
         <div id="js-preloader" className="js-preloader loaded">
@@ -66,14 +69,14 @@ function LandingPage() {
         </div>
       </header>
 
-      {/* Main Banner (Owl Carousel placeholder) */}
-      <div className="main-banner" id="top">
+      {/* Main Banner */}
+  <div className="main-banner" id="top">
         <div className="container">
           <div className="row">
             <div className="col-lg-12">
               <div className="owl-carousel owl-banner">
                 {/* First Slide */}
-                <div className="item item-2">
+                <div className="item item-2 banner-card">
                   <div className="header-text">
                     <span className="category">Gender Awareness</span>
                     <h2>Promote equality and empowerment for all</h2>
@@ -89,7 +92,7 @@ function LandingPage() {
                   </div>
                 </div>
                 {/* Second Slide */}
-                <div className="item item-3">
+                <div className="item item-3 banner-card">
                   <div className="header-text">
                     <span className="category">GAD Training</span>
                     <h2>Education leads to equality and progress</h2>
@@ -111,14 +114,14 @@ function LandingPage() {
       </div>
 
       {/* Services Section */}
-      <div className="services section" id="services">
+  <div className="services section" id="services">
         <div className="container">
           <div className="row">
             {/* First Service */}
             <div className="col-lg-4 col-md-6">
-              <div className="service-item">
+              <div className="service-item service-card">
                 <div className="icon">
-                  <img src="assets/images/service-01.png" alt="gender sensitivity training" />
+                  <img src="/src/assets/images/service-01.png" alt="gender sensitivity training" className="service-img" />
                 </div>
                 <div className="main-content">
                   <h4>Gender Sensitivity Training</h4>
@@ -131,9 +134,9 @@ function LandingPage() {
             </div>
             {/* Second Service */}
             <div className="col-lg-4 col-md-6">
-              <div className="service-item">
+              <div className="service-item service-card">
                 <div className="icon">
-                  <img src="assets/images/service-02.png" alt="gad seminars" />
+                  <img src="/src/assets/images/service-02.png" alt="gad seminars" className="service-img" />
                 </div>
                 <div className="main-content">
                   <h4>GAD Seminars</h4>
@@ -146,9 +149,9 @@ function LandingPage() {
             </div>
             {/* Third Service */}
             <div className="col-lg-4 col-md-6">
-              <div className="service-item">
+              <div className="service-item service-card">
                 <div className="icon">
-                  <img src="assets/images/service-03.png" alt="community programs" />
+                  <img src="/src/assets/images/service-03.png" alt="community programs" className="service-img" />
                 </div>
                 <div className="main-content">
                   <h4>Community Programs</h4>
@@ -254,15 +257,15 @@ function LandingPage() {
         </div>
       </div>
 
-      {/* Team Section */}
-      <div className="team section" id="team">
+      {/* Team Section (Administration) */}
+  <div className="team section" id="team">
         <div className="container">
           <div className="row">
             {/* Member 1 */}
             <div className="col-lg-3 col-md-6">
-              <div className="team-member">
+              <div className="team-member team-card">
                 <div className="main-content">
-                  <img src="assets/images/member-01.jpg" alt="" />
+                  <img src="/src/assets/images/member-01.jpg" alt="GAD Coordinator" className="team-img" />
                   <span className="category">GAD Coordinator</span>
                   <h4>Sophia Rose</h4>
                   <ul className="social-icons">
@@ -275,9 +278,9 @@ function LandingPage() {
             </div>
             {/* Member 2 */}
             <div className="col-lg-3 col-md-6">
-              <div className="team-member">
+              <div className="team-member team-card">
                 <div className="main-content">
-                  <img src="assets/images/member-02.jpg" alt="" />
+                  <img src="/src/assets/images/member-02.jpg" alt="GAD Alternate" className="team-img" />
                   <span className="category">GAD Alternate</span>
                   <h4>Cindy Walker</h4>
                   <ul className="social-icons">
@@ -290,9 +293,9 @@ function LandingPage() {
             </div>
             {/* Member 3 */}
             <div className="col-lg-3 col-md-6">
-              <div className="team-member">
+              <div className="team-member team-card">
                 <div className="main-content">
-                  <img src="assets/images/member-03.jpg" alt="" />
+                  <img src="/src/assets/images/member-03.jpg" alt="Campus Admin" className="team-img" />
                   <span className="category">Campus Admin</span>
                   <h4>David Hutson</h4>
                   <ul className="social-icons">
@@ -305,9 +308,9 @@ function LandingPage() {
             </div>
             {/* Member 4 */}
             <div className="col-lg-3 col-md-6">
-              <div className="team-member">
+              <div className="team-member team-card">
                 <div className="main-content">
-                  <img src="assets/images/member-04.jpg" alt="" />
+                  <img src="/src/assets/images/member-04.jpg" alt="Unit Coordinator" className="team-img" />
                   <span className="category">Unit Coordinator</span>
                   <h4>Stella Blair</h4>
                   <ul className="social-icons">
@@ -323,7 +326,7 @@ function LandingPage() {
       </div>
 
       {/* Events Section */}
-      <div className="section events" id="events">
+  <div className="section events" id="events">
         <div className="container">
           <div className="row">
             <div className="col-lg-12 text-center">
@@ -335,11 +338,11 @@ function LandingPage() {
 
             {/* Event 1 */}
             <div className="col-lg-12 col-md-6">
-              <div className="item">
+              <div className="item event-card">
                 <div className="row">
                   <div className="col-lg-3">
                     <div className="image">
-                      <img src="assets/images/event-01.jpg" alt="event 1" />
+                      <img src="/src/assets/images/event-01.jpg" alt="event 1" className="event-img" />
                     </div>
                   </div>
                   <div className="col-lg-9">
@@ -362,11 +365,11 @@ function LandingPage() {
 
             {/* Event 2 */}
             <div className="col-lg-12 col-md-6">
-              <div className="item">
+              <div className="item event-card">
                 <div className="row">
                   <div className="col-lg-3">
                     <div className="image">
-                      <img src="assets/images/event-02.jpg" alt="event 2" />
+                      <img src="/src/assets/images/event-02.jpg" alt="event 2" className="event-img" />
                     </div>
                   </div>
                   <div className="col-lg-9">
@@ -389,11 +392,11 @@ function LandingPage() {
 
             {/* Event 3 */}
             <div className="col-lg-12 col-md-6">
-              <div className="item">
+              <div className="item event-card">
                 <div className="row">
                   <div className="col-lg-3">
                     <div className="image">
-                      <img src="assets/images/event-03.jpg" alt="event 3" />
+                      <img src="/src/assets/images/event-03.jpg" alt="event 3" className="event-img" />
                     </div>
                   </div>
                   <div className="col-lg-9">
@@ -473,7 +476,6 @@ function LandingPage() {
         </div>
       </div>
 
-
       {/* Footer */}
       <footer>
         <div className="container">
@@ -484,7 +486,7 @@ function LandingPage() {
           </div>
         </div>
       </footer>
-    </>
+    </div>
   );
 }
 
