@@ -88,7 +88,7 @@ function Chatbot() {
       <div className="top-bar">
         <div className="left-menu">
           <div className="logo" onClick={toggleDropdown} ref={logoRef}>
-            <span>CCAT</span>
+            <span>GAD</span>
             <span className="arrow">⌄</span>
           </div>
           {showDropdown && (
@@ -130,7 +130,7 @@ function Chatbot() {
           </div>
 
           <div className="disclaimer">
-            Chatbot CCAT can make mistakes. Check important info.
+            Chatbot GAD-CvSU CCAT can make mistakes. Check important info.
           </div>
         </div>
       </div>
