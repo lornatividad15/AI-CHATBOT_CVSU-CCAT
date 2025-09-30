@@ -1,3 +1,4 @@
+import { Helmet } from "react-helmet";
 
 
 import React, { useEffect, useState } from "react";
@@ -6,10 +7,6 @@ import "./assets/css/fontawesome.css";
 import "./assets/css/templatemo-scholar.css";
 import "./assets/css/owl.css";
 import "./assets/css/animate.css";
-import "./assets/css/flex-slider.css";
-
-
-
 
 
 
@@ -24,8 +21,19 @@ function LandingPage() {
   }, []);
 
   return (
-    <div className="landing-page-scroll">
-      {/* Preloader */}
+    <>
+      <Helmet>
+        <link
+          rel="stylesheet"
+          href="https://unpkg.com/swiper@7/swiper-bundle.min.css"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+          rel="stylesheet"
+        />
+      </Helmet>
+      <div className="landing-page-scroll">
+  {/* Preloader */}
       {preloaderVisible && (
         <div id="js-preloader" className="js-preloader loaded">
           <div className="preloader-inner">
@@ -486,7 +494,8 @@ function LandingPage() {
           </div>
         </div>
       </footer>
-    </div>
+      </div>
+    </>
   );
 }
 
